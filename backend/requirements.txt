@@ -1,0 +1,20 @@
+fastapi
+uvicorn
+python-dotenv
+pymongo
+motor
+bcrypt
+passlib
+google-api-python-client
+langchain
+langchain-openai
+
+# AI and Data Analysis
+google-generativeai
+pandas
+langchain-experimental
+httpx
+beautifulsoup4
+lxml
+openpyxl
+email-validator
